@@ -2,7 +2,7 @@
 # Hi there, I'm Subasri Vijayakumar 👋
 
 <p align="center">
-  <img src="./banner.png" alt="Subasri Vijayakumar Banner" width="100%">
+  <img src="./banner.jpeg" alt="Subasri Vijayakumar Banner" width="100%">
 </p>
 
 ---
