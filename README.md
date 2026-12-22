@@ -2,7 +2,7 @@
 # Hi there, I'm Subasri Vijayakumar 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&lines=First+Year+Computer+Science+Student;Aspiring+AI+Engineer;Future+Cloud+Engineer;Always+Learning+🚀" alt="Typing SVG" />
+  <img src="./assets/banner.png" alt="Subasri Vijayakumar Banner" width="100%">
 </p>
 
 ---
