@@ -4,6 +4,9 @@
 <p align="center">
   <img src="./WhatsApp Image 2026-11-29 at 3.43.03 PM.jpeg" alt="Banner" width="100%">
 </p>
+<p align="center">
+  <img src="./assets/banner.png" alt="Subasri Vijayakumar Banner" width="100%">
+</p>
 
 ---
 
