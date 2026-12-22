@@ -2,7 +2,7 @@
 # Hi there, I'm Subasri Vijayakumar 👋
 
 <p align="center">
-  <img src="./assets/banner.png" alt="Subasri Vijayakumar Banner" width="100%">
+  <img src="./WhatsApp Image 2026-11-29 at 3.43.03 PM.jpeg" alt="Banner" width="100%">
 </p>
 
 ---
